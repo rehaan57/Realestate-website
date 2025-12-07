@@ -1,0 +1,31 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @media (prefers-color-scheme: light) {
+      .background { fill: black; }
+      .foreground { fill: white; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .background { fill: white; }
+      .foreground { fill: black; }
+    }
+  </style>
+  <g clip-path="url(#clip0_7960_43945)">
+    <!-- House roof -->
+    <path d="M90 35L25 85H45V145H135V85H155L90 35Z" fill="#c9a86c"/>
+    <!-- Door -->
+    <rect x="75" y="100" width="30" height="45" rx="2" fill="#2d2620"/>
+    <!-- Door handle -->
+    <circle cx="98" cy="125" r="3" fill="#c9a86c"/>
+    <!-- Window left -->
+    <rect x="55" y="95" width="15" height="15" rx="2" fill="#2d2620"/>
+    <!-- Window right -->
+    <rect x="110" y="95" width="15" height="15" rx="2" fill="#2d2620"/>
+    <!-- Chimney -->
+    <rect x="115" y="50" width="15" height="30" fill="#c9a86c"/>
+  </g>
+  <defs>
+    <clipPath id="clip0_7960_43945">
+      <rect width="180" height="180" fill="white" />
+    </clipPath>
+  </defs>
+</svg>
